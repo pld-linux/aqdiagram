@@ -9,3 +9,20 @@
  includedir=${prefix}/include
  
  Name: aqdiagram
+--- aqdiagram-0.1.5/0BUILD.orig	2026-01-04 15:31:24.000000000 +0100
++++ aqdiagram-0.1.5/0BUILD	2026-04-24 21:46:25.072192105 +0200
+@@ -29,10 +29,13 @@
+     <option id="prefix" type="string">
+       <default>/usr/local</default>
+     </option>
++    <option id="libdir" type="string">
++      <default>$(option_prefix)/lib</default>
++    </option>
+     <setVar name="prefix">$(option_prefix)</setVar>
+     <setVar name="sysconfdir">$(option_prefix)/etc</setVar>
+     <setVar name="bindir">$(option_prefix)/bin</setVar>
+-    <setVar name="libdir">$(option_prefix)/lib</setVar>
++    <setVar name="libdir">$(option_libdir)</setVar>
+     <setVar name="includedir">$(option_prefix)/include</setVar>
+     <setVar name="datadir">$(option_prefix)/share</setVar>
+     <setVar name="localedir">$(option_prefix)/share/locale</setVar>
