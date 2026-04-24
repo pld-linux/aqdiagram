@@ -1,0 +1,11 @@
+--- aqdiagram-0.1.5/aqdiagram.pc.in.orig	2026-04-24 18:57:23.935109849 +0200
++++ aqdiagram-0.1.5/aqdiagram.pc.in	2026-04-24 18:58:38.748037885 +0200
+@@ -1,7 +1,7 @@
+ prefix=@prefix@
+ 
+ exec_prefix=${prefix}
+-libdir=${exec_prefix}/lib
++libdir=@libdir@
+ includedir=${prefix}/include
+ 
+ Name: aqdiagram
